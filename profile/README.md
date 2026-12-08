@@ -27,7 +27,7 @@
 We show where automation pays off and deliver a roadmap, prioritised by effort and benefit.
 
 **Automate business processes**<br>
-Recurring processes, from the first enquiry to invoicing, run as integrated workflows. Email, ERP, CRM and DATEV are connected, not replaced.
+Recurring processes, from the first enquiry to invoicing, run as integrated workflows, built with tools such as n8n on your own server. Email, ERP, CRM and DATEV are connected, not replaced.
 
 **Use AI where it counts**<br>
 For documents, emails and internal knowledge. Decisions remain traceable and in the hands of your team.
@@ -42,7 +42,7 @@ On-chain events and incoming euro stablecoin payments flow straight into ERP, ac
 1. **Intro call:** we clarify your requirements and where automation could help.
 2. **Process analysis:** selected processes, assessed by benefit and effort.
 3. **Step-by-step implementation:** starting where value comes quickly.
-4. **Operations:** we monitor the workflows and develop them further with you.
+4. **Handover:** your team takes over operations, with documentation and a walkthrough. New requirements become follow-up projects.
 
 ### Where we are
 
